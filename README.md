@@ -6,7 +6,7 @@ Concluinte do Técnico em Desenvolvimento de Sistemas pelo SENAI, em busca de um
 
 ## Projetos
 
-- **[SmartDesk](https://github.com/otavio-espindola/smartdesk)** — Helpdesk com IA assistiva: chamados, SLA, anexos, auditoria e sugestões de IA aprovadas por atendentes (Spring Boot, Vue 3, PostgreSQL, Docker).
+- **[SmartDesk](https://github.com/otavio-espindola/smartdesk)** — Helpdesk com IA assistiva: chamados, SLA, anexos, auditoria e sugestões de IA aprovadas por atendentes (Spring Boot, Vue 3, PostgreSQL, Docker). **Demo:** [smartdesk-demo.onrender.com](https://smartdesk-demo.onrender.com)
 - **[StockFlow](https://github.com/otavio-espindola/stockflow)** — Controle de estoque com API REST em Spring Boot e interface web em Vue 3 + TypeScript.
 - **[EventHub](https://github.com/otavio-espindola/eventhub)** — Gestão de eventos, participantes e inscrições, com regras de capacidade, lotação e dashboard (Spring Boot, Vue 3, PostgreSQL).
 
